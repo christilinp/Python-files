@@ -1,0 +1,3 @@
+About Python
+Beginner Friendly
+Have Many built-in Packages and Modules

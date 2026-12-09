@@ -1,14 +1,14 @@
-from palindrome import is_palindrome as p
+src=open("sample.txt","r")
+dest=open("odd.txt","w")
+n=1
+for line in src:
+	if n%2==1:
+		dest.write(line)
+	n+=1
+src.close()
+dest.close()
 
-s=input("Enter a string:")
-longest=""
-
-if p(s):
-	print(f'{s} is Plaindrome')
-
-for i in range(len(s)):
-	for j in range(i+1,len(s)+1):
-		sub=s[i:j]
-		if p(sub) and len(sub)>len(longest):
-			longest=sub
-print("Longest palindromic substring:",longest)
+print("Odd lines copied to odd.txt:")
+f=open("odd.txt","r")
+print(f.read())
+f.close()
